@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ojay195.twa",
+      "sha256_cert_fingerprints": [
+        "4C:82:F8:D0:BA:84:C2:7D:F2:43:3A:13:2C:12:5B:17:13:02:BD:4D:FB:92:29:88:14:E5:B4:4A:B9:98:9C:8C"
+      ]
+    }
+  }
+]
